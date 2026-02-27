@@ -1,0 +1,7 @@
+interface:
+  display_name: "M5Stack Tab5 App Dev"
+  short_description: "Scaffold and debug Tab5 PlatformIO/Arduino firmware (M5Unified/M5GFX)."
+  brand_color: "#111827"
+  default_prompt: "Create a complete PlatformIO + Arduino project for M5Stack Tab5, including platformio.ini, code, and upload commands."
+policy:
+  allow_implicit_invocation: true
